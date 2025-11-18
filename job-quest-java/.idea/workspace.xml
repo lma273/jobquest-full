@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ef661737-c1ee-4be9-aa44-fd4b37e054f8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/.env" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/api/axiosConfig.js" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/api/axiosConfig.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/CandidateRegisterForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/CandidateRegisterForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/LoginForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/LoginForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/RecruiterRegisterForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/components/Auth/RecruiterRegisterForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/components/JobsList.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/components/JobsList.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/main.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/main.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-quest-frontend/src/pages/JobListings.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/job-quest-frontend/src/pages/JobListings.jsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3578khufg4ekUYVF3M4FkB7fSse" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "pp",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/admin/Desktop/PTUD/dn-btl/job-quest-java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="JobQuestBackendApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="jobquestbackend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.krish.jobquestbackend.JobQuestBackendApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.25659.39" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.25659.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ef661737-c1ee-4be9-aa44-fd4b37e054f8" name="Changes" comment="" />
+      <created>1762449900017</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762449900017</updated>
+      <workItem from="1762449901535" duration="306000" />
+      <workItem from="1762531089657" duration="3607000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
